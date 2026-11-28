@@ -1,0 +1,601 @@
+response_id,segment,arr_usd,nps_score,comment,true_theme
+R0000,SMB,12200.0,3,Thee helpdesk takes days o reply even for critical issues!,support_speed
+R0001,SMB,10500.0,10,Reallyy easy to us and it saves us hours very week great roduct.,ease_of_use
+R0002,Mid-Market,52000.0,3,"Pricing is expensive for a tteam our size for what we actualy use, however very intuitive and adoption was quick",pricing
+R0003,SMB,14600.0,1,Getting help is slow to respondd when somethig is urgent!,support_speed
+R0004,Mid-Market,46900.0,4,Please add more iintegrations with our tools.,integrations
+R0005,Mid-Market,52800.0,4,Still waiting for a working HubSpot sync for our finance team.,integrations
+R0006,Mid-Market,44000.0,4,"To be fair, mobile crashes often.",mobile_bugs
+R0007,Mid-Market,82000.0,6,The renewal increase went up too much this year!,pricing
+R0008,Mid-Market,57600.0,6,good,noise
+R0009,Enterprise,247500.0,5,good,noise
+R0010,Enterprise,216000.0,6,"As a team, miissing more integrations with our tools it's a gap!",integrations
+R0011,Enterprise,209500.0,5,no comment,noise
+R0012,SMB,8600.0,10,Our success team is proactive and responsive and drives real value.,great_csm
+R0013,SMB,9300.0,4,Getting help keeps us wating which hurts our operations.,support_speed
+R0014,Enterprise,212700.0,8,We need a Salesforce integratioon that actuallyy sycs so data stays in sync.,integrations
+R0015,Mid-Market,61500.0,10,Very intuitive with almost no training,ease_of_use
+R0016,SMB,17100.0,7,"In general, we'd love a Salesforce integration that actuaally syncs for our finance team!",integrations
+R0017,Mid-Market,70500.0,5,Reports are too basic so we export everything to Excel.,reporting_limits
+R0018,SMB,10600.0,10,"In general, our rep is fantastic and drives real value.",great_csm
+R0019,SMB,11300.0,9,"As a team, very intuitive with almost noo training!",ease_of_use
+R0020,Mid-Market,30900.0,2,"s a team, the cost per seat is expensive for a team our size given our budget.",pricing
+R0021,Mid-Market,75300.0,4,The cost per seat is expensive for a team our size for what we actually use,pricing
+R0022,SMB,10500.0,10,Very intuitive and it saves us hours every week!,ease_of_use
+R0023,Mid-Market,70100.0,5,Getting set up nneeded more hand-holding especially the ddata migration!,onboarding
+R0024,SMB,12100.0,9,"As a team, our rep is always available thank you.",great_csm
+R0025,SMB,7400.0,1,Gettinng help takes days to reply which hurts our operations but very intuitive and adoption was quick!,support_speed
+R0026,Mid-Market,54900.0,5,Implementation was confusing with too few training materrials. Alsoo the CSM is proactive and responsive thank you!,onboarding
+R0027,Enterprise,362400.0,5,Reports don't let us slice by region we stil build decks by hhand.,reporting_limits
+R0028,Mid-Market,46900.0,4,"Oveall, training new users ws painful especially the data migration ut our rep is always available thank you!",onboarding
+R0029,Mid-Market,35700.0,2,"As a team, the cost per seat wnt up tooo much compared to alternatives!",pricing
+R0030,Enterprise,178500.0,9,Really easy to use and it ssaes us hours every week great product and dashboards are very limited and leadership wants more detail!,ease_of_use
+R0031,Mid-Market,67100.0,5,The renewal increase is expensive for a team our size for what we actually use and the CSM iis proactive and reesponsiive thank you.,pricing
+R0032,Mid-Market,74500.0,0,"Overall, your support team is slow to respond which hurts our operations.",support_speed
+R0033,SMB,13600.0,1,Tickett responses esccalations take forever.,support_speed
+R0034,Enterprise,241700.0,4,Custom reports are very limited!,reporting_limits
+R0035,Mid-Market,38100.0,10,Our customer success manager is alays available best ppartner we have.,great_csm
+R0036,SMB,16200.0,5,"Generally, custom reports can't be customised enough coompared to whaat we had before.",reporting_limits
+R0037,SMB,6900.0,5,Getting help needs too many follow-ups,support_speed
+R0038,Mid-Market,69100.0,7,The reporting can't be customised enouugh compared to what we had before!,reporting_limits
+R0039,Mid-Market,85800.0,9,"As a team, our cussttomer success manager goes above and beyond thank yoou but missing better API coverage so data stays in sync",great_csm
+R0040,Enterprise,367200.0,9,Really easy to use and everyone likes it great produt. Also the iOS app freezes when uploading after the last update.,ease_of_use
+R0041,SMB,14000.0,6,Custom reports can't be customised nough compared to what we had before!,reporting_limits
+R0042,Enterprise,236700.0,6,Still waiting for native SAP connectivity to aavoid double ent.,integrations
+R0043,Mid-Market,54000.0,2,Licensin is xpensive for a team our size this year.,pricing
+R0044,SMB,11400.0,7,ok,noise
+R0045,Mid-Market,81500.0,3,"In general, the renewal increase is too high!",pricing
+R0046,Enterprise,241000.0,6,no comment,noise
+R0047,SMB,10500.0,9,Very intuitive and everyone likes it love it.,ease_of_use
+R0048,SMB,7800.0,6,Th reportn are too basic and leadership wants more detail. Also the app is slow and unstable on oolder phones,reporting_limits
+R0049,SMB,6700.0,6,"As a team, dashboards are too basic we still build decks b hand.",reporting_limits
+R0050,Enterprise,278700.0,6,"To b fair, dashboards are ver limited and leadership wants more detail.",reporting_limits
+R0051,Mid-Market,42900.0,7,nothing to add,noise
+R0052,SMB,10300.0,7,"Generally, onboarding took much longer han promised and we nearly gave up and please add a working HubSpot sync for our finance team.",onboarding
+R0053,SMB,12900.0,6,no comment,noise
+R0054,SMB,7900.0,6,The reporting don't let us slice by region compared to what we hhad before.,reporting_limits
+R0055,Mid-Market,80000.0,4,Licensing is hardd to justify this year.,pricing
+R0056,Mid-Market,45700.0,0,Getting help keeps us waiting!,support_speed
+R0057,Enterprise,148200.0,6,"Honestly, customm reports don't let us slice by region so we export everything to Excel. Also our team picked it up quickly and adoption was quick keep it up.",reporting_limits
+R0058,SMB,11100.0,5,"In general, ticet responses akes days to reply and we lose time.",support_speed
+R0059,Enterprise,365300.0,4,Please add native SAP connectivity to avoid double entry!,integrations
+R0060,SMB,8100.0,5,Your suport team iis slow to respond.,support_speed
+R0061,SMB,15900.0,3,The cost per seat went up too much!,pricing
+R0062,Enterprise,219100.0,2,The helpdesk is slow to respond which hurts our operationns but please add a woorking HubSpot sync so data staays in sync.,support_speed
+R0063,Enterprise,177600.0,0,"Generally, the helpdesk needs too many follow-ups which hurts our operations.",support_speed
+R0064,SMB,11300.0,5,all good thanks,noise
+R0065,Mid-Market,64900.0,7,"Generally, the reporting can't be customissed enough we still build decks by hand but pricing is hard to justify for what we actually use.",reporting_limits
+R0066,SMB,15800.0,2,"Honestly, pricing is too high for whaat we actually use.",pricing
+R0067,Mid-Market,57100.0,10,Our account manager really understands our bussiness!,great_csm
+R0068,SMB,13200.0,6,The app on Android is slow and unstable out on site. Also tthe CSM iss proative and responsive.,mobile_bugs
+R0069,SMB,13000.0,10,Our rep is proactive and responsive,great_csm
+R0070,Enterprise,317200.0,8,"In general, we'd ove a Salesforce integration that actually syncs",integrations
+R0071,Enterprise,129900.0,8,"In genera, please add a working HubSpot sync",integrations
+R0072,Enterprise,152400.0,9,"Honestly, our rep reallly understands our business but onboarding took much longer than promised and we nearly gave up!",great_csm
+R0073,SMB,8700.0,7,Dashboards are too basic so we exprt eeverything to Excel.,reporting_limits
+R0074,SMB,8200.0,9,Really easy to use and it saves us hours every week keep it up!,ease_of_use
+R0075,SMB,7000.0,5,Pricing went p too much this year.,pricing
+R0076,Enterprise,273900.0,7,Implementation took much longer than prmised and we nearrly gave up.,onboarding
+R0077,SMB,11500.0,9,Very intuitive ad it saes us hours every week.,ease_of_use
+R0078,Enterprise,363400.0,6,The analytics ecton on't let us slice by region we still buld decks by hand but support is slow to respond even for critical issues!,reporting_limits
+R0079,SMB,10300.0,8,Missing better API coverage so data stays in sync!,integrations
+R0080,SMB,12600.0,6,The cost per seat is expensive for a team our size compared to alternatives but missing more integrations with our tools it's a gap,pricing
+R0081,Enterprise,218200.0,7,Still waiting for native SAP connectivity iit's a ggap,integrations
+R0082,Mid-Market,89200.0,6,nothing to add,noise
+R0083,SMB,16500.0,9,"Very intuitive and everyone likes it grea product, however the rollout wa painful!",ease_of_use
+R0084,SMB,17700.0,6,Training new users needed more hand-holding with too few training materials.,onboarding
+R0085,SMB,14300.0,2,"To be fair, the helpdesk needs too many flloow-upss even for critical issues.",support_speed
+R0086,Mid-Market,37400.0,3,"Generally, implementation was confusing and we nearly gave up",onboarding
+R0087,Mid-Market,66100.0,7,Please add a working HuubSpot sync to void duble entry!,integrations
+R0088,Mid-Market,50300.0,7,Still waiting for better API coverage it's a gap,integrations
+R0089,SMB,16500.0,3,"Overll, your support team needs too many follow-ups when ssomething is urgent!",support_speed
+R0090,Enterprise,255000.0,10,Our team pickked it up quickly and adoption was quick,ease_of_use
+R0091,SMB,17000.0,7,-,noise
+R0092,SMB,12600.0,5,The analytics section are too basic and leadership wants more detail and getting set up took much longer than promised for our team.,reporting_limits
+R0093,Enterprise,323400.0,10,Our customer uccess manager really understands our business best partner we have.,great_csm
+R0094,Enterprise,355400.0,5,Getting help keeps us waiting.,support_speed
+R0095,SMB,16500.0,3,Pricing is too high given our udget!,pricing
+R0096,Enterprise,187200.0,3,"Generally, icensinng went up too much!",pricing
+R0097,Mid-Market,88400.0,3,Pricng is expensive for a team our size this year.,pricing
+R0098,Mid-Market,54800.0,5,The renewal increase went up too much given our budget.,pricing
+R0099,Enterprise,128400.0,10,Our rep goes above and eyod thank you!,great_csm
+R0100,SMB,12200.0,0,"To be fair, ticcket responses is slow to respond even for critical issues.",support_speed
+R0101,Mid-Market,50500.0,10,Our rep really understands oour busineess best partner we have.,great_csm
+R0102,SMB,12700.0,5,We'd love a working HubSpt sync it's a gap,integrations
+R0103,SMB,12500.0,10,"To be fair, super user friendly and everyone likes it.",ease_of_use
+R0104,Mid-Market,36400.0,4,Still waiting for more integrations with our tools it's a gap.,integrations
+R0105,Enterprise,271800.0,8,Missing native SAAP connectivity to avoid double entry,integrations
+R0106,Mid-Market,33800.0,5,"Generally, reports are very limited so we export everything to Excel",reporting_limits
+R0107,SMB,6300.0,7,Missing more integrations with our tools for our finance team.,integrations
+R0108,SMB,14400.0,2,Mobile is buggy on older phones!,mobile_bugs
+R0109,SMB,9900.0,6,decent overall,noise
+R0110,Mid-Market,69900.0,3,Licensing is expensive for a team our size this year,pricing
+R0111,SMB,13300.0,9,"The CSM really understands our business, however your support team escalations takee forever!",great_csm
+R0112,Enterprise,234500.0,6,"Overall, the app freezes when uploading!",mobile_bugs
+R0113,Mid-Market,85500.0,5,"To be fai, the app on AAndroid is slow and unstable on older phones. Also very ituitive with almost no training!",mobile_bugs
+R0114,SMB,7900.0,10,Super user friendly with almst no training!,ease_of_use
+R0115,Mid-Market,79900.0,3,Getting help is slow to respond when somthing is urgent,support_speed
+R0116,Mid-Market,75500.0,5,"Generally, getting help kkeeps us waiting.",support_speed
+R0117,Enterprise,361700.0,9,Our team picked it up quickly and it saves us hours every week keep it up.,ease_of_use
+R0118,Enterprise,246600.0,7,"Honnestly, the price doesn't match the value.",pricing
+R0119,Mid-Market,87900.0,4,Training new users was conffusng for our team and the mbile pp is buggy after thee last update.,onboarding
+R0120,Mid-Market,73300.0,6,Dashboards lack flexibility we stil build decks by hnd.,reporting_limits
+R0121,Enterprise,303200.0,5,Getting set up was painful for our team.,onboarding
+R0122,SMB,17800.0,6,"Generally, the mobile app logs us out randomly",mobile_bugs
+R0123,SMB,10000.0,5,good,noise
+R0124,SMB,16900.0,1,"Generally, the app on Android is slow and unstable for our field staff.",mobile_bugs
+R0125,Enterprise,157600.0,4,The reporting lack flexibility compared to what we had beforee.,reporting_limits
+R0126,SMB,11400.0,9,Very intuitive and everyone likes it,ease_of_use
+R0127,Mid-Market,42000.0,7,good,noise
+R0128,SMB,10700.0,5,"As a tam, picing is hard to justify",pricing
+R0129,Mid-Market,70900.0,4,The iOS app crashes often for our fiel staff,mobile_bugs
+R0130,SMB,8800.0,5,Ticket responses is slow to respond when something is urgent.,support_speed
+R0131,Enterprise,306000.0,5,We'd love a working HubSpot sync to avoid double entry!,integrations
+R0132,SMB,16800.0,5,-,noise
+R0133,Mid-Market,68200.0,6,The cost per seat is hard o justify this yer.,pricing
+R0134,SMB,14500.0,10,Our success tteeam is fantastic thank you!,great_csm
+R0135,Mid-Market,72400.0,3,The price doesn't match the value compared to alternatives!,pricing
+R0136,Enterprise,198200.0,9,"In general, our success team goes above and beyond.",great_csm
+R0137,Enterprise,145300.0,10,Our team picked it up quickly and everyone likes it.,ease_of_use
+R0138,SMB,13100.0,5,"Overall, the analytics section are too basic compared to hat we had before.",reporting_limits
+R0139,SMB,14600.0,8,We need native SAP connectivity.,integrations
+R0140,Mid-Market,61700.0,6,"The cost per seat is too high this year, however we need a Saleforce ntegration that actually syncs forr our finnance team.",pricing
+R0141,Mid-Market,37800.0,3,Suport needs too many follow-ups which hurts our operations and the mobile app freezes when uploading after the last update,support_speed
+R0142,SMB,17700.0,7,no comment,noise
+R0143,Mid-Market,40900.0,4,Pricing is epensive for a team our size for what we actully use,pricing
+R0144,Mid-Market,35300.0,10,Our success team is antastic.,great_csm
+R0145,Mid-Market,45900.0,5,Support is slow to respond even for critiical issues and mobie is slow and unstable after the last update!,support_speed
+R0146,Enterprise,333900.0,9,"To be ffair, our team picked it up quickly and adoption wa quick keep it up.",ease_of_use
+R0147,SMB,14600.0,4,Ticket responses needs too many follow-ups when something is urgent.,support_speed
+R0148,Mid-Market,80800.0,0,"IIn general, your upport team needs too many follow-ups when something is urggent!",support_speed
+R0149,Mid-Market,35000.0,3,LLcesing is too high for what we actually use,pricing
+R0150,Mid-Market,44100.0,7,"Overall, pricing went up too much this year",pricing
+R0151,Enterprise,241900.0,2,The moobille app logs us out randomly out on site.,mobile_bugs
+R0152,Enterprise,302700.0,0,"Overall, support keeps us waiting which hurts our operations.",support_speed
+R0153,Mid-Market,54400.0,3,The app freezes when uploading out on sitte!,mobile_bugs
+R0154,Enterprise,366800.0,10,Our team picked it up quickly love it,ease_of_use
+R0155,Mid-Market,84500.0,10,"As a tea, ou account manager is proactive and responsive!",great_csm
+R0156,Mid-Market,35200.0,4,"Custom reports don't let us slice by region we still build decks by hand, however implementation was painful!",reporting_limits
+R0157,SMB,15000.0,7,all good thanks,noise
+R0158,Enterprise,205400.0,4,Ticket responses takes days to reply when something is urrgent,support_speed
+R0159,Mid-Market,61800.0,2,"To be fair, the iOS app freezes wheen uploadiing for our field stff!",mobile_bugs
+R0160,Enterprise,293000.0,5,We'd love a working HubSpot sync it's a gap.,integrations
+R0161,Mid-Market,70200.0,3,"To be fair, the app is slow and nstable out on site. Also the helpdesk esalations take forever when something is urgent!",mobile_bugs
+R0162,SMB,8100.0,4,Training new users needed more hand-holding!,onboarding
+R0163,SMB,11300.0,9,Super user friendly and everone likes it love it.,ease_of_use
+R0164,SMB,14300.0,7,"To be fair, please add better API coverage",integrations
+R0165,Mid-Market,44100.0,7,"As a team, the reporting are ver limited!",reporting_limits
+R0166,Mid-Market,85800.0,5,"As a team, the price is too high.",pricing
+R0167,Mid-Market,78000.0,9,Simple and clean interface and everyone likes it great product!,ease_of_use
+R0168,Enterprise,165000.0,7,Training new users was painful,onboarding
+R0169,Enterprise,192900.0,5,"Your support team keeps us waiting even for critical issues, however reports are too basic we still build decks by hand!",support_speed
+R0170,Mid-Market,82100.0,5,no comment,noise
+R0171,Enterprise,280100.0,4,"In general, getting help escalations take forever and we lose time.",support_speed
+R0172,SMB,13800.0,10,"As a team, rally easy to use and adoption was quick.",ease_of_use
+R0173,Enterprise,147900.0,6,Missing a working HubSpot sync so data stays in sync.,integrations
+R0174,Enterprise,301100.0,5,The mobile app iss buggy on older phones.,mobile_bugs
+R0175,Enterprise,139800.0,7,"Overall, custom reports can't be customised enough so we export everything to Excel.",reporting_limits
+R0176,Mid-Market,44900.0,1,Support keeps us waiting even for critical issues,support_speed
+R0177,Enterprise,155900.0,7,"To be fair, the renewal increase went up too much given our budget",pricing
+R0178,Enterprise,160800.0,1,The helpdesk takes dys to reply.,support_speed
+R0179,SMB,16200.0,9,"Honestly, the CSM is fantastic, however ticket responses is slow to respond eveen for critical issues.",great_csm
+R0180,SMB,7600.0,4,Lcensing went up too much compared to alternativees.,pricing
+R0181,Enterprise,315800.0,7,Licensing is hard to justify given our budget.,pricing
+R0182,Enterprise,179000.0,7,Getting set up needed more hand-holding and we nearly gave up but mble crashes often out on site!,onboarding
+R0183,Mid-Market,51000.0,6,"Honestly, the analytics section can't be customised enough. Also our accoount managger really understands our business tthank you.",reporting_limits
+R0184,SMB,6800.0,6,"Honestty, implementation needed more hand-holding for our team!",onboarding
+R0185,SMB,6300.0,10,Really easy to use.,ease_of_use
+R0186,SMB,6600.0,5,Getting set up was poorly documented with too few training materials and please add native SAP connectivity to avoid double entry!,onboarding
+R0187,Mid-Market,61300.0,5,"To be fairr, the rollout was confusing for our team.",onboarding
+R0188,Enterprise,201700.0,1,The app is slow and unstable out on site,mobile_bugs
+R0189,SMB,8100.0,6,"To be fair, we need native SAP connectivity it's a gap but dashboardds don't let us slice by region!",integrations
+R0190,Mid-Market,74500.0,4,The app crashes often out on site.,mobile_bugs
+R0191,SMB,6200.0,6,Please add a Salesforce integration that actually syncs so data stays in sync!,integrations
+R0192,Enterprise,346600.0,8,"Missing better API coverage it's a gap, however our team picked it up quickly and everyone liikes it!",integrations
+R0193,SMB,9800.0,4,"Honestly, the reporting don't let us slice by region we still build decks by hand.",reporting_limits
+R0194,Mid-Market,49100.0,5,Missing a working HubSpot sync it's a gap!,integrations
+R0195,SMB,16600.0,6,"Honestly, we'd love a Salesforce integration that actually syncss s dta stays in sync.",integrations
+R0196,SMB,17100.0,10,The CSM is fantastic thank you.,great_csm
+R0197,Mid-Market,66800.0,5,Custom reports don't let us slice byy region and leadership wants more detail.,reporting_limits
+R0198,SMB,13100.0,4,The analytics section are too basic we still build decks by hand!,reporting_limits
+R0199,Mid-Market,87900.0,5,Reports can't be customised enough compared to what we ha before!,reporting_limits
+R0200,Mid-Market,81600.0,2,Support keeps us waiting and e lose time.,support_speed
+R0201,SMB,14100.0,2,Pricing is expensive for a tam our size.,pricing
+R0202,Mid-Market,75500.0,1,"o be fair, thhe iOS app crashes often for our field saff!",mobile_bugs
+R0203,SMB,17100.0,8,We need better API coverage for our finance team.,integrations
+R0204,Mid-Market,81100.0,5,"To be fair, still waiting for more integrations with our tools it's a gap.",integrations
+R0205,Enterprise,294200.0,6,"In general, the analytics section are too basic and leadership wants more detail!",reporting_limits
+R0206,Enterprise,373400.0,7,The rollout tookk much lnger than promised and we nearly gave up,onboarding
+R0207,SMB,12200.0,5,Please add a Salesfoce integration that actually syncs.,integrations
+R0208,SMB,6100.0,4,"Generally, the cost per seat is expensive for a team our size compared to alternativves.",pricing
+R0209,SMB,16500.0,5,The analytics seection can't be customised enouugh and leadership wants more detail,reporting_limits
+R0210,SMB,9200.0,5,"Ovraall, the cost per seat doesn't match the value this year.",pricing
+R0211,Enterprise,184900.0,5,nothing to add,noise
+R0212,SMB,11400.0,4,Getting help escalations take forever when someting is urgent!,support_speed
+R0213,SMB,11500.0,3,"Overall, licensing is expensive for a team our size.",pricing
+R0214,SMB,9700.0,10,Our cusstomer successs manager goes above and beyond best partner we have but getting help akes days to reply and we lose ttime,great_csm
+R0215,SMB,8700.0,7,"Generally, the analytics section don't let us slice by region compared tto what we had before.",reporting_limits
+R0216,Enterprise,238900.0,5,Licensing doesn't match the vallue.,pricing
+R0217,SMB,10500.0,5,Reports are too basic so we export everything to Excel and the CSM is proactive and responsive.,reporting_limits
+R0218,SMB,12500.0,4,The helpdesk need too many follow-ups when something is urgent,support_speed
+R0219,Enterprise,355100.0,3,Licensing doesn't match the vlue for what we actually use.,pricing
+R0220,SMB,9100.0,10,Our rep is practive and responsive thank you and mobile is buggy,great_csm
+R0221,Enterprise,209600.0,7,its ok i guess,noise
+R0222,SMB,10400.0,7,Missing bette API coverae for our finance team!,integrations
+R0223,SMB,6500.0,4,"To be fair, we need better API coverage so data stays in sync!",integrations
+R0224,Enterprise,215200.0,4,The helpdesk needs too many follow-ups which hurts our operations!,support_speed
+R0225,SMB,12100.0,2,"To be far, the renewal increase is too high given our budget.",pricing
+R0226,SMB,8800.0,8,Missing a working HubSpot sync.,integrations
+R0227,SMB,8400.0,6,n/a,noise
+R0228,Mid-Market,43600.0,9,Simplle and clean interface and everyone likes it great product.,ease_of_use
+R0229,Enterprise,255300.0,10,Our teaam picked it up quickly and everyone likes it grea product bt the helpdesk is slow too respond and we lose time!,ease_of_use
+R0230,SMB,16000.0,5,Getting help takes days tto reply when something is urgent!,support_speed
+R0231,Mid-Market,35000.0,1,"To be fair, the iOS app logs us out randomly ou on site.",mobile_bugs
+R0232,Enterprise,189700.0,5,Support needs too many follloww-ups and we lose time.,support_speed
+R0233,Mid-Market,56100.0,5,"To be fair, geetting set up was confusing and we nearly gave up.",onboarding
+R0234,Mid-Market,48300.0,1,"Generaly, your support team is slow to respond",support_speed
+R0235,SMB,15100.0,3,Pricing is hard to justify compared to alternatives.,pricing
+R0236,Mid-Market,41400.0,10,Our rep is proactive and responsive. Also pricinng is hard to justify for what we actually uuse!,great_csm
+R0237,SMB,7000.0,7,"The renewal increase is expeensive for a team our size forr what we actually use, however the CSM is proactive and responsive.",pricing
+R0238,Mid-Market,49400.0,9,Very intuitive with almost no training keep it up!,ease_of_use
+R0239,Enterprise,313200.0,1,"Mobile logs us out randomly out on site, however getting help escalattions take foorrever and we lose time.",mobile_bugs
+R0240,SMB,9900.0,4,The cost per seat i hard to juusttify,pricing
+R0241,Mid-Market,87300.0,3,Dashboards lack flexibility we still build decks by han,reporting_limits
+R0242,Mid-Market,80200.0,9,"Geerally, our account manager is proactive and responsive thank you.",great_csm
+R0243,SMB,11100.0,9,OOur aaccount manager goes above and beyond and drives real value.,great_csm
+R0244,SMB,11300.0,9,Our rep goes above and beyond best partner we have and getting help is slow to resppod even for critical issues.,great_csm
+R0245,SMB,11700.0,6,The app crashes oftten.,mobile_bugs
+R0246,SMB,17300.0,0,Yor supprt team neeeds too mmany follow-ups even for critical issues. Also the price went up oo much compared to alternatives,support_speed
+R0247,Mid-Market,67800.0,3,"To be fair, custom reports are too baasic and leadership wants moree detail!",reporting_limits
+R0248,Enterprise,208400.0,9,"Honestly, simple and clea inteface.",ease_of_use
+R0249,Mid-Market,40100.0,4,"Honestly, the helpdesk keeps us waiting and we lose time. Also the renewal increase wentt up too much this year.",support_speed
+R0250,SMB,13400.0,2,"As a team, your support team takes days to reply when something is urgent.",support_speed
+R0251,Mid-Market,89300.0,5,its ok i guess,noise
+R0252,SMB,10000.0,7,decent overall,noise
+R0253,SMB,17100.0,8,good,noise
+R0254,Mid-Market,44100.0,5,We'd love native SAP connectivity it's a gap and our team picked it up quickly and it saves us hours evey week keep it up!,integrations
+R0255,Mid-Market,80700.0,6,Reports are too basic!,reporting_limits
+R0256,SMB,7700.0,9,The CSM goes above and beyond and drives real value!,great_csm
+R0257,Enterprise,242700.0,4,"Honestly, the mobile app logs us out randomly ou on site!",mobile_bugs
+R0258,Mid-Market,82400.0,5,Please add more integrationss with our tools it's a gap. Also the iOS app is bugggy out on site.,integrations
+R0259,SMB,18000.0,6,Still waiting for a Salesforce integration that actually syncs to avoid ouble entry.,integrations
+R0260,Enterprise,321700.0,1,"Honestly, the app on Android freezes when uploading on older phones. Also still waiting for better API coverage so data stays in sync.",mobile_bugs
+R0261,SMB,15200.0,6,The price doesn't match the value compared to alterrnatives ut the rollout wass poorly documennted for our team!,pricing
+R0262,Mid-Market,40200.0,10,Super user friendly and everyone likes it keep it up.,ease_of_use
+R0263,Mid-Market,67000.0,6,We need a Salesforce integrration that actally syncs to avoid double entry but the reporting are too basic and ledersship wants more detail.,integrations
+R0264,SMB,11200.0,2,"Thhe helpdesk escalatioons take forever which hurts our operations, however the app on Adroid freezes when uploading for our field staff!",support_speed
+R0265,Enterprise,167500.0,6,The rollout was paiful with tooo few training materials.,onboarding
+R0266,SMB,12900.0,7,Dashoars lack flexibility so we export everything to Excel!,reporting_limits
+R0267,SMB,6900.0,7,The price is expensive fr a team our size!,pricing
+R0268,SMB,13300.0,9,Really easy to use and adoption was quick.,ease_of_use
+R0269,SMB,6300.0,3,Moile is buggy on olderr phones.,mobile_bugs
+R0270,Mid-Market,89100.0,3,The helpesk keeps us waitiing and we losse time.,support_speed
+R0271,Enterprise,306900.0,9,"Honestly, our rep goes above and beyond thank you",great_csm
+R0272,SMB,14300.0,4,Reports are very limited we still build decks by hand,reporting_limits
+R0273,Enterprise,295900.0,2,The app logs us out randomly on older phones!,mobile_bugs
+R0274,SMB,17000.0,5,The cost per seat desn't match the value given our budgeet.,pricing
+R0275,SMB,10800.0,10,Really easy to us and it saves us hours every week love it,ease_of_use
+R0276,Enterprise,287200.0,10,Our account manager is fanttastic thank youu,great_csm
+R0277,Enterprise,309100.0,0,"Overall, the helpdesk needs too many follow-ups.",support_speed
+R0278,Mid-Market,58400.0,10,Our success team is fantastic best partner we have!,great_csm
+R0279,Mid-Market,77000.0,7,"In general, ccustom reports can't be customise enough.",reporting_limits
+R0280,Mid-Market,87200.0,5,"Custom reports are very limited and leadership wants more detail, however the helpdesk needs oo many follow-ups.",reporting_limits
+R0281,SMB,6400.0,9,Really easy to use keep it up and oour rep really understands our business best partner we have,ease_of_use
+R0282,SMB,16700.0,10,Simple and clean interface and everyone likes it!,ease_of_use
+R0283,SMB,8000.0,4,Custom reports lack flexibility and leadersip wants more detail!,reporting_limits
+R0284,Mid-Market,49800.0,4,We need a Salesforce integration that actually syncs.,integrations
+R0285,Enterprise,287100.0,5,Custom reports are too bassic,reporting_limits
+R0286,Mid-Market,31500.0,7,We'd love native SAP connectivity for our finnance team!,integrations
+R0287,SMB,7400.0,10,"To be fair, super user friendly and everyone likes it love it.",ease_of_use
+R0288,SMB,7300.0,7,"Generally, the analytics secctionn can'tt be customised enough we still build decks by hand but the cost per seat is too high this year",reporting_limits
+R0289,Enterprise,253400.0,5,We need aa working HubSpot sync.,integrations
+R0290,Enterprise,333000.0,9,"As a team, simple and clea interface great product!",ease_of_use
+R0291,Enterprise,312900.0,4,We'd love native SAP connectivity,integrations
+R0292,Mid-Market,81300.0,7,Missing better API coverage to avoid double entry!,integrations
+R0293,Enterprise,198400.0,4,"To be fair, the price doesn't match the valuee compared to alternatives",pricing
+R0294,Enterprise,370000.0,2,The iOS app is buggy on older phones!,mobile_bugs
+R0295,Mid-Market,33600.0,7,"Generally, the price went up too much",pricing
+R0296,Mid-Market,72700.0,9,Our account manager is always aavailable,great_csm
+R0297,Mid-Market,30100.0,4,We' love a Salesforce integration that actually syncs so data stays in sync.,integrations
+R0298,Mid-Market,38900.0,3,"As a team, getting set up needeed more hand-holding with too few training materialss.",onboarding
+R0299,SMB,11100.0,4,Still waiting for more integrations with our tools so data stays in sync!,integrations
+R0300,SMB,8300.0,5,Dashboardds are too basic and leaderrshipp wants more dettail.,reporting_limits
+R0301,Mid-Market,36800.0,0,Th helpdesk takes dayss to replly even for criticaal issues. Also the iOS app logs us out randomy.,support_speed
+R0302,Mid-Market,55300.0,2,The renewal increae is expensive for a team our size this year!,pricing
+R0303,Mid-Market,72600.0,8,fine,noise
+R0304,Mid-Market,46100.0,4,The mobile app freezes when uploading after thee last updat.,mobile_bugs
+R0305,Enterprise,365100.0,0,Your support team akes days to reply when something is urrgent. Also our team picked it up quickly and adopion was quick keep it up.,support_speed
+R0306,Enterprise,154500.0,5,nothing to add,noise
+R0307,SMB,12800.0,4,The ap on Anndroid crashes ften out on site. Also our rep goes above and beyond.,mobile_bugs
+R0308,Enterprise,300700.0,3,"In general, the price is too high.",pricing
+R0309,SMB,16600.0,4,Getting set up took much longer than promised with too few trainiing materials but the appp on Androi freezes when uploading on older phones.,onboarding
+R0310,SMB,11000.0,4,The app on Android logs us ouut randomly for our field taff,mobile_bugs
+R0311,SMB,12000.0,8,We'd love more integrations with our tools s data stays in sync.,integrations
+R0312,SMB,16600.0,3,The iOS app logs us out randomly on older phones.,mobile_bugs
+R0313,SMB,6500.0,2,Ticket responses needs too many follow-ups even for critical issues!,support_speed
+R0314,Enterprise,275900.0,2,The cost per seat doesn't match the alue compared to alternatives.,pricing
+R0315,SMB,14400.0,4,"Generally, pricing is expensive for a team our size given our budget!",pricing
+R0316,SMB,14900.0,8,Missing better API coverage!,integrations
+R0317,SMB,10500.0,4,"To be fair, reports are too basic and leadership wants more deetail.",reporting_limits
+R0318,Mid-Market,50100.0,5,"As a team, impementation was porly doocumented.",onboarding
+R0319,SMB,6600.0,5,"To be far, thee rollout was confusing, however the app reezes when uploading on older phones!",onboarding
+R0320,Enterprise,241900.0,4,Getting hellp escalations take forever. Also licensing is too high given our budget!,support_speed
+R0321,SMB,7500.0,10,Simpple and clean interface and adoption was quick!,ease_of_use
+R0322,SMB,6900.0,0,"In general, ticket responses needs too many follow-ups whn something is urgent!",support_speed
+R0323,Mid-Market,89400.0,9,Our rep is always availablle best partner we have.,great_csm
+R0324,Mid-Market,35900.0,10,Simple and clean interface and adoption was quick great product.,ease_of_use
+R0325,Mid-Market,62600.0,4,Pricing doesn't match the value given our budget!,pricing
+R0326,SMB,11500.0,9,"Generally, very intuitive and it saavve us hurs every week, however your upport tam takes days to reply.",ease_of_use
+R0327,SMB,8300.0,3,Ticket responses is slow to respond even for critical issues.,support_speed
+R0328,Mid-Market,32400.0,4,Getting help takes days to reply but getting set up was oorly documented with too few training materials.,support_speed
+R0329,SMB,7700.0,9,Super usr friendly ith almost no training great product but the helpdesk takes days to reply which hurts our operations.,ease_of_use
+R0330,SMB,10900.0,7,Reports don't le us slice by region so we eport everything to Excel,reporting_limits
+R0331,SMB,8100.0,4,"As a team, please add a Salesforce integration that acually syncs!",integrations
+R0332,Enterprise,252300.0,1,The mobile app is buggy out on site.,mobile_bugs
+R0333,Mid-Market,30200.0,5,The price is expensive for a team our size comparred to alternatives. AAlso missinng a workking HubSpot sync t's a gaap,pricing
+R0334,Mid-Market,50300.0,10,Simple and lean interface and adoopption wass quick great product.,ease_of_use
+R0335,Enterprise,345400.0,6,We'd love a working HubSpot sync to avoid double entry.,integrations
+R0336,Mid-Market,31300.0,5,The cost per seeat went up too much for what we actually use,pricing
+R0337,Mid-Market,46600.0,10,"Generally, our team picked it up quickly and it saves us hours every week keep it up.",ease_of_use
+R0338,Enterprise,227600.0,10,"Overall, our team picked it up quickly with almost no training love it.",ease_of_use
+R0339,Mid-Market,59100.0,10,Super user friendly and everyone likes it!,ease_of_use
+R0340,Mid-Market,30700.0,8,"To be fair, mising more integrations with our tools it's a gap. Also our team pickked it up quickly and adoption was quick keep it up",integrations
+R0341,SMB,16200.0,10,"To be fair, really easy o use and it saves us hours eery week love it.",ease_of_use
+R0342,Mid-Market,48300.0,10,"Overall, super user friendly love it.",ease_of_use
+R0343,Mid-Market,61000.0,5,"Overall, the price doesn't match the value this year.",pricing
+R0344,SMB,8000.0,5,"In general, licensing doesn't match the value compared to alternativees.",pricing
+R0345,SMB,14100.0,5,"Oveall, the rollout took much longer than promised nd we nearly gave up.",onboarding
+R0346,SMB,12900.0,6,"Honestly, pricin is expensive for a team our size compared to alternatives.",pricing
+R0347,Mid-Market,87200.0,4,eports lack flexibility compared to what we had before.,reporting_limits
+R0348,Enterprise,358600.0,6,"To be fair, still waiting for better API coverage it's a gap!",integrations
+R0349,SMB,13900.0,10,"To be fair, our team picked it up quickly and everyone likes it",ease_of_use
+R0350,SMB,11900.0,9,Really easy to use love it.,ease_of_use
+R0351,SMB,15700.0,3,The rollout was poorrly documented for our tam!,onboarding
+R0352,SMB,14100.0,5,Reports can't be cstomised enough.,reporting_limits
+R0353,Mid-Market,85700.0,7,all good thanks,noise
+R0354,Enterprise,125900.0,5,"To be fair, the rollout was poorly documented",onboarding
+R0355,Enterprise,315400.0,2,The mobile app is buggy out on site.,mobile_bugs
+R0356,SMB,17700.0,5,"In geeral, onboarding was painful and we nearly gave up",onboarding
+R0357,SMB,15000.0,10,"As a team, simple and clean interface!",ease_of_use
+R0358,Enterprise,297500.0,7,"Generally, priicing went up too much this year. Also mobile is slow and unstable out on site.",pricing
+R0359,SMB,7300.0,7,Getting set up tok much longer than promised especiall the data migration.,onboarding
+R0360,Mid-Market,47100.0,7,ok,noise
+R0361,Enterprise,374100.0,6,raining new users was painful espcially the data migration!,onboarding
+R0362,Enterprise,336900.0,3,"In genera, dashboards are too bsic compared to what we had before",reporting_limits
+R0363,Mid-Market,32300.0,6,The app is slow an unstable for our field staff.,mobile_bugs
+R0364,Enterprise,292200.0,6,We need a Salesforce integgrattion that actually syncs to avoi double entry.,integrations
+R0365,Mid-Market,81300.0,6,The analytics section can't bee customised enough we still buiild decks by hand.,reporting_limits
+R0366,Mid-Market,55100.0,2,"To be fair, the cost per seat is hard to justif given our budget",pricing
+R0367,Mid-Market,63400.0,9,Our teaam picked it up quickly and it sves us hours every week but getting help escalations take forever when something is urgent,ease_of_use
+R0368,SMB,12200.0,10,Our success team is fantastic,great_csm
+R0369,SMB,7000.0,7,"To be fair, pleasse add a Salesforce integration hat actualy syncs to avoid double entry. Also realy easy to use and it saves us hours every wweek!",integrations
+R0370,Enterprise,163200.0,7,The price is epeensive for a team our size,pricing
+R0371,Enterprise,371300.0,10,"As a team, our rep is poactivee and responsive.",great_csm
+R0372,Mid-Market,44900.0,6,Training new usrs needed more hand-holding with too feew training materials!,onboarding
+R0373,Enterprise,184800.0,7,"Overall, implementation was confusin and we nearrly ave up.",onboarding
+R0374,Mid-Market,44000.0,7,"To be fair, implementation was poorly documented with too few training materials and super user friendly and it saves us hours every week",onboarding
+R0375,SMB,7600.0,2,"Overall, the cost per seat is hard to justify for what we actually use!",pricing
+R0376,Mid-Market,72100.0,6,good,noise
+R0377,Mid-Market,89100.0,3,The cost per seat is expensive for a team our size.,pricing
+R0378,Mid-Market,36800.0,4,Missing more integrations with our tools so data stays in sync,integrations
+R0379,SMB,15500.0,5,Support is sow to respond when something is urgent,support_speed
+R0380,SMB,12300.0,10,The CSM goes above and beyond best partner we have!,great_csm
+R0381,Enterprise,264400.0,8,decent overall,noise
+R0382,SMB,7100.0,10,"Honestly, our team picked it up quickly and everyone likes it. Also custom repor are too basic we till build decks by hand.",ease_of_use
+R0383,Mid-Market,84500.0,7,Please add a Salesforce integration thaat actually syncs it's a gap!,integrations
+R0384,Enterprise,294200.0,10,"As a team, the CSM goes above and beyond and drives real value.",great_csm
+R0385,Mid-Market,43300.0,6,nothing to add,noise
+R0386,Mid-Market,67800.0,6,decent overall,noise
+R0387,Enterprise,188600.0,10,"Generally, our customer sccess manage is proactive and responsive best partnerr we have but our team picked it up quickly and eveeryone likes it keep it up",great_csm
+R0388,SMB,7400.0,5,"Inn general, the analytics section are too basic and leadership wants more detail",reporting_limits
+R0389,SMB,14500.0,1,The iOS app crashes often after the last update.,mobile_bugs
+R0390,Mid-Market,73100.0,5,The mobile app is buggy on older phones!,mobile_bugs
+R0391,SMB,17700.0,4,The price is too high for what we actually use!,pricing
+R0392,Mid-Market,40300.0,5,"Generally, the price is too high given our budget",pricing
+R0393,Mid-Market,58500.0,4,Dashboards can't be customisedd enough so we export everything to Excel.,reporting_limits
+R0394,Enterprise,266000.0,6,Pricing is hard to justify given our budget!,pricing
+R0395,Mid-Market,85000.0,10,"Overall, our success team is proactive and responsive.",great_csm
+R0396,Mid-Market,89400.0,6,"Honesstly, please add a Salesforce inntegration that actually syncs for our finance team ut our account manager is always available.",integrations
+R0397,SMB,9700.0,2,Support keeps us waiting and we lose time,support_speed
+R0398,Mid-Market,64300.0,10,Our rep is proactive and resonsive.,great_csm
+R0399,Enterprise,321900.0,4,Reports are too basic.,reporting_limits
+R0400,SMB,14300.0,6,The reporting can't be customised enough and leadership wants more detail.,reporting_limits
+R0401,SMB,8500.0,0,"Generally, getting help neds too may followw-ups which hurts ur operations.",support_speed
+R0402,Mid-Market,60700.0,5,Your support team needs too many follow-ups which hurts our operations.,support_speed
+R0403,SMB,11500.0,5,Pricing went up too much given our budget,pricing
+R0404,Mid-Market,75500.0,3,Reports are too basic so we export everything to Excel,reporting_limits
+R0405,Mid-Market,64100.0,5,all good thanks,noise
+R0406,Enterprise,210300.0,2,The helpdesk needs too many fllow-ups and we lose time.,support_speed
+R0407,Mid-Market,58600.0,6,We'd love a working HubSpot sync it's a gap.,integrations
+R0408,SMB,8200.0,6,Reports don't let us slice by region and the iOS app freezes when uploading after the last update,reporting_limits
+R0409,SMB,6500.0,3,"Overall, implementation needed more hand-holding especially tthe data migratiion",onboarding
+R0410,Enterprise,205100.0,3,Implmenntation needed more hannd-holding especially the data migration.,onboarding
+R0411,SMB,8100.0,4,"In general, the reporting ar too basic we still build decks by hand.",reporting_limits
+R0412,SMB,16900.0,0,Support ecalations take forever whhen something is urgent.,support_speed
+R0413,Mid-Market,73700.0,6,Please add better API coverage.,integrations
+R0414,Mid-Market,56700.0,3,The reenewal increase went up too much.,pricing
+R0415,Mid-Market,58600.0,9,The CSM goes above and beyonnd,great_csm
+R0416,SMB,9500.0,9,"In genral, our success team goes above and beyond but missing a Salsforce integration that actually syncs to avoid double entry.",great_csm
+R0417,SMB,11100.0,6,Reports are very limited and leadership wants more detail.,reporting_limits
+R0418,Mid-Market,59600.0,9,"As a team, really easy to use with almost no training great prroduct",ease_of_use
+R0419,Enterprise,310100.0,2,"As a team, ticket responses needs too many follow-ups.",support_speed
+R0420,Mid-Market,55600.0,7,nothing to add,noise
+R0421,SMB,17800.0,10,Our team picked it up quickly and adoption wa quik.,ease_of_use
+R0422,Enterprise,251100.0,5,nothing to add,noise
+R0423,Mid-Market,44300.0,5,Onboaading took much longer than promised especilly the data migration,onboarding
+R0424,Enterprise,194500.0,5,"To be fair, pricing doesn't match the vvalue for what we actually use!",pricing
+R0425,Enterprise,298400.0,4,Please add native SAP connectivity for our finance team.,integrations
+R0426,Enterprise,314400.0,9,Simpple and clean interface with almost no training great product,ease_of_use
+R0427,SMB,9200.0,8,nothing to add,noise
+R0428,SMB,8300.0,2,Getting help escalations take forever which hurts our operations.,support_speed
+R0429,Enterprise,223600.0,10,Super user friendly with almost no training great product. Also the rollout was poorly documented especially he dat miration.,ease_of_use
+R0430,SMB,14900.0,3,Training neww users needed more hand-holding and we nearly gave up!,onboarding
+R0431,Mid-Market,87800.0,4,We eed a Salesforce inegration that actually syncs it's a gp.,integrations
+R0432,SMB,14800.0,3,Dashboardds don't let us slice by region so we export everything to Excel.,reporting_limits
+R0433,Mid-Market,50300.0,10,Really easy to use with almost no training great product.,ease_of_use
+R0434,Mid-Market,60800.0,9,"To be fair, our customer success manager is fantasic and drives real value and really easy to use with almost no training.",great_csm
+R0435,SMB,8700.0,5,no comment,noise
+R0436,Mid-Market,49500.0,4,Still waitinng for a working HubSpot syn it's a gap. Also our team picked it u quickl and everyonne likes it great product.,integrations
+R0437,Mid-Market,51200.0,3,The mobile app is buggy for our field staff!,mobile_bugs
+R0438,Mid-Market,68300.0,7,Onboarding was poorly documented especially the data migration.,onboarding
+R0439,Mid-Market,89700.0,4,The helpdek iss slow to respoond when sometin is urgent.,support_speed
+R0440,Mid-Market,45400.0,5,Onboarding needed more hand-holding especially the data migration.,onboarding
+R0441,Mid-Market,65700.0,4,Implementation needed more hand-holding and we nearly gave up,onboarding
+R0442,SMB,7700.0,7,The cst per seat is hard to justify compared to alternatives. Also realy easyy to use keep it up,pricing
+R0443,SMB,15300.0,5,"Generally, your support tem keeps us waiting even for critical issues, however the app on Android logs us out randomly fo our field staff.",support_speed
+R0444,Mid-Market,84200.0,9,"In general, eally easy to use and everyone likes it.",ease_of_use
+R0445,Mid-Market,73400.0,6,The mobile app is slow and unstable,mobile_bugs
+R0446,SMB,14900.0,10,Very intuitive andd it ssaves us hours every week,ease_of_use
+R0447,SMB,14000.0,4,Please add a working HubSpot sync it's a gap.,integrations
+R0448,Mid-Market,84400.0,5,"To be fair, we'd love more integrations with our tools so data stays in sync and the analytics section lack flexibility we still build decks by hand",integrations
+R0449,Mid-Market,76200.0,6,"In gneral, dashboards don't let us slice by region so we export everything to Excel",reporting_limits
+R0450,Mid-Market,62000.0,9,Our account manager is alwys availaable thank you.,great_csm
+R0451,Enterprise,268700.0,10,The CSM is fantastic.,great_csm
+R0452,Mid-Market,71600.0,9,"Overall, our customer success manager rally understands our business and drives real valuee!",great_csm
+R0453,SMB,7800.0,7,all good thanks,noise
+R0454,SMB,14600.0,5,Pricing is too high compared to alternatives,pricing
+R0455,Mid-Market,68100.0,5,Training new users wa poorly documented with too few training materials ut the app on Android is slow and unstable fo our field staff,onboarding
+R0456,Mid-Market,50600.0,0,"Honestly, ticket responses is slw to respond which hurts our operations.",support_speed
+R0457,SMB,13300.0,4,"Generally, the price is expensive for a team our size this yeear!",pricing
+R0458,Mid-Market,81500.0,4,The app freezes when uplloading for our field staff!,mobile_bugs
+R0459,SMB,9100.0,9,Our success team is fantastic thank you. Also the app on Android crashes often for our field staff.,great_csm
+R0460,SMB,6800.0,4,Pricing doesn't match the value this yer!,pricing
+R0461,Mid-Market,36100.0,4,Dashboards lack flexibility so we export everything to Excel.,reporting_limits
+R0462,Enterprise,199900.0,2,Support is slow to respond.,support_speed
+R0463,Enterprise,172300.0,7,-,noise
+R0464,SMB,17300.0,10,Super user friendly and adoption was quick.,ease_of_use
+R0465,Mid-Market,84200.0,5,"Overall, reports are very limited coared to what we had before.",reporting_limits
+R0466,Mid-Market,45700.0,2,The helpdesk keeps us waiting even for critical issues!,support_speed
+R0467,Mid-Market,72900.0,0,Support keeps us waiting wheen something is urgent,support_speed
+R0468,Enterprise,273600.0,8,We'd love more integrations with our tools for our finance team.,integrations
+R0469,SMB,17600.0,1,The mobile app is buggy after the last update.,mobile_bugs
+R0470,Mid-Market,62600.0,5,ok,noise
+R0471,SMB,16300.0,4,The reporting can't be customised enoough we still build decks by handd.,reporting_limits
+R0472,Mid-Market,88000.0,8,"To be fair, missng better API coverage but our successs team really undersands our busiiness thank you!",integrations
+R0473,Enterprise,167600.0,4,Licensing doesn't matcch the value.,pricing
+R0474,Enterprise,277800.0,10,Our success team goes above and beyond and drives real value.,great_csm
+R0475,SMB,6700.0,9,"To be fair, very intuitive with almost no training.",ease_of_use
+R0476,Enterprise,347500.0,4,"Overall, custom reports lac flexibility so e export everything to Excel but the cost per seat is expensive for a team our size compared to alternatives",reporting_limits
+R0477,SMB,14100.0,3,The helpdesk is sow to respond when something is urgent!,support_speed
+R0478,SMB,13700.0,6,Custom reports are very lmited and leadership wants more detail.,reporting_limits
+R0479,SMB,10400.0,6,n/a,noise
+R0480,Mid-Market,42600.0,7,its ok i guess,noise
+R0481,Enterprise,251000.0,2,Ticket responses eeds too many follow-upss even for critical issues.,support_speed
+R0482,Mid-Market,83700.0,9,Super user friendly with almost no trainiig!,ease_of_use
+R0483,Enterprise,282700.0,3,"As a team, support is slow to respond.",support_speed
+R0484,SMB,13000.0,9,Super user friendly and everyone likes it.,ease_of_use
+R0485,Mid-Market,69900.0,2,The app is slow and unstable on oder phones.,mobile_bugs
+R0486,SMB,11900.0,4,Implementation was confusing especially the data migration!,onboarding
+R0487,Mid-Market,59400.0,9,"Overall, simple and clean interface and everyone likes it keep it up!",ease_of_use
+R0488,Mid-Market,84800.0,6,all good thanks,noise
+R0489,Enterprise,304400.0,3,"The reporting can't be customised enough cmpred to what we had befre, however super user friendly and adoption was quick great product.",reporting_limits
+R0490,SMB,11500.0,7,Missig a Salesfoce integration that actually sycs it's a gap.,integrations
+R0491,SMB,7500.0,1,Your support team take dys to reply which hurts our operations.,support_speed
+R0492,SMB,11400.0,9,The CSM goes above and beyond and drives real value. Also custom reports can't be ccustomised enough so we export everything to Excel.,great_csm
+R0493,Mid-Market,69200.0,6,"As a team, mobile logs us out randomly out on site, however or rep really understands our business and drives real value.",mobile_bugs
+R0494,SMB,16300.0,6,"In geeneral, still waiiting for a working HubSpot sync for our finance team.",integrations
+R0495,Mid-Market,86900.0,6,We needd native SAP connectivity.,integrations
+R0496,SMB,8600.0,9,Or success team is always available thank you,great_csm
+R0497,Mid-Market,78000.0,7,The cost per seat is too high,pricing
+R0498,SMB,15100.0,6,Licensing went up too much given our budget. Also getting set up took much longer than promised with too few training materials.,pricing
+R0499,Mid-Market,87900.0,10,"Honestly, super user friendly and everyone likes it keep it up",ease_of_use
+R0500,Mid-Market,70000.0,3,The helpdesk is slow to respond which hurts our operations,support_speed
+R0501,Mid-Market,50200.0,5,"Generally, we need a working HubSpot sync it's a gap",integrations
+R0502,SMB,15200.0,5,"Honestly, the obile app is slow and unstable on older phones",mobile_bugs
+R0503,Mid-Market,62300.0,3,The cost per seat is hard to justify compaared to alternatives and still waiting for more integrations wit our tools so ddata stays in sync!,pricing
+R0504,Enterprise,161400.0,4,Support keeps s waiting and we lose time.,support_speed
+R0505,Enterprise,257800.0,7,"To bee fair, training new users needed moree hand-holding and we nearly gave up.",onboarding
+R0506,SMB,15500.0,2,Mobile is buggy for our field staff!,mobile_bugs
+R0507,Enterprise,248100.0,6,Mobile is slow and unstable for our field staff.,mobile_bugs
+R0508,Mid-Market,47700.0,2,"To be fair, the cost per seat is expensive for a teeam our size.",pricing
+R0509,Enterprise,224200.0,9,"In general, simple and clean intterface with almost no training keep it up.",ease_of_use
+R0510,SMB,15500.0,10,Our rep goes above and beyond and drives real value.,great_csm
+R0511,Mid-Market,59200.0,5,"As a team, implementation was confusing for our team!",onboarding
+R0512,Enterprise,225900.0,7,"As a teeam, we need better API cverage it's a gap!",integrations
+R0513,Enterprise,282000.0,8,all good thanks,noise
+R0514,Enterprise,220500.0,3,The analytics section are too basic compared to what we hd before.,reporting_limits
+R0515,SMB,8300.0,4,We'd lovee bettter API coverage for our finnance team,integrations
+R0516,Enterprise,190500.0,6,Onboarding was conffusiing especiially the data migration!,onboarding
+R0517,Mid-Market,69500.0,3,"To be fair, custom reports can't be customised enough.",reporting_limits
+R0518,Mid-Market,54000.0,4,Licensing went up too much for what we actually se.,pricing
+R0519,SMB,13500.0,4,"Honestly, geting help escalations ake forever eveen for critical issues.",support_speed
+R0520,SMB,16100.0,9,Really easy to use and adoption was quick keep it up.,ease_of_use
+R0521,Enterprise,362100.0,6,no comment,noise
+R0522,Enterprise,263200.0,5,Dashboards don't let us slice by region s we export everything to Excel.,reporting_limits
+R0523,SMB,17200.0,6,Still waiting for a Salesforce integration that actully syncs so data stays in sync and the reporting are vry llimited.,integrations
+R0524,Enterprise,147000.0,2,"Generally, the app freezes when uplading on older phones.",mobile_bugs
+R0525,SMB,16300.0,7,all good thanks,noise
+R0526,SMB,6500.0,9,Our success team is proactive and responsive and drives real value.,great_csm
+R0527,Enterprise,245900.0,3,Getting set up needed more hand-holding especially the data migration.,onboarding
+R0528,SMB,6700.0,2,"The iOS app iis sow and unstable for our field staff, however vry intuitive and adoption was quick great prodct!",mobile_bugs
+R0529,SMB,10400.0,4,"Overall, pricing doesn't match the value.",pricing
+R0530,Mid-Market,35800.0,1,"As a team, your support team takes days to reply which hurts our oprations",support_speed
+R0531,SMB,6700.0,5,fine,noise
+R0532,SMB,15100.0,0,Your support team keeps us waiting,support_speed
+R0533,SMB,8800.0,0,"As a team, your support team takes days to reply.",support_speed
+R0534,Enterprise,265800.0,1,The app on Android freezes when uloading after the last updaate.,mobile_bugs
+R0535,Mid-Market,43400.0,5,n/a,noise
+R0536,SMB,13700.0,1,Ticket responses escalations take foreverr and we lose time!,support_speed
+R0537,Mid-Market,82200.0,4,We'd ove more integrations with our tools to avoid double entry!,integrations
+R0538,Enterprise,212700.0,5,Implementation took much longer than proomised with too few trainng materials!,onboarding
+R0539,SMB,16300.0,2,The helpdesk takes days to reply which hurts our operations,support_speed
+R0540,Enterprise,294200.0,7,Missing native SAP connectivity it's a gap!,integrations
+R0541,Enterprise,371300.0,8,no comment,noise
+R0542,SMB,13700.0,6,Missing better API coverage to avoid double entry,integrations
+R0543,Mid-Market,68700.0,10,"To be fair, our customer success manager is fantastic!",great_csm
+R0544,Mid-Market,85500.0,4,Custom reports lack flexibility.,reporting_limits
+R0545,SMB,14500.0,5,The analytics section are too basic and leadership wants more detail.,reporting_limits
+R0546,Mid-Market,83200.0,9,"OOur account manager goes above and beyond, however the anlytics sction don't let us slice by region compare to what wee had before.",great_csm
+R0547,Mid-Market,47700.0,4,Still waiting for better API coverage. Also the app freezes when uploading on older phones!,integrations
+R0548,Enterprise,164700.0,9,"In general, super use friendly and it saves us hours every week!",ease_of_use
+R0549,Mid-Market,39100.0,5,nothing to add,noise
+R0550,Mid-Market,76300.0,5,Pricing went up too much for what we ctually use,pricing
+R0551,Mid-Market,58300.0,0,"In general, the helpdesk keeps us waiting which urts our operations.",support_speed
+R0552,Enterprise,244900.0,5,all good thanks,noise
+R0553,Mid-Market,43600.0,10,The CSM is fantastic and drives real value.,great_csm
+R0554,Enterprise,355600.0,6,"Generally, please add a Salesfforce interationn that actually syncs to avoid double entry!",integrations
+R0555,SMB,9700.0,3,"As a team, the cost per seaat is too igh for what we actually use",pricing
+R0556,Enterprise,251500.0,6,Still waiting for a Salesforce integration that actually syncs.,integrations
+R0557,Mid-Market,40200.0,5,The iOS app crashes often for our field staff.,mobile_bugs
+R0558,Enterprise,194100.0,1,Support ttakes dys tto reply when somethingg is urgent!,support_speed
+R0559,SMB,11100.0,4,Sill aiting for a working HubSpot sync so data stays in sync,integrations
+R0560,Mid-Market,87700.0,2,The price is expensive for a team our size iven our budget,pricing
+R0561,SMB,14800.0,4,"Ovrall, support keeps us waiting when something is urgent.",support_speed
+R0562,Mid-Market,31000.0,10,Simple and clean interface aand it saves u hours ever week!,ease_of_use
+R0563,SMB,8200.0,3,"Overall, the cost per seat is too hhigh compared to alternatives!",pricing
+R0564,SMB,12800.0,4,TThe analytics seection lack flexibility and leadership wants more etail annd onboarding needed more hand-holding especially the data migration.,reporting_limits
+R0565,SMB,6200.0,4,The iOS app freezes when uploading after the last update,mobile_bugs
+R0566,Enterprise,128600.0,3,"The cos per eaat is too high compared to alternatives, however traainiing new users was poorly documented with too few training materials!",pricing
+R0567,Mid-Market,33300.0,6,Reports can't be customised enough we still build decks by hand.,reporting_limits
+R0568,Enterprise,244300.0,9,"Generally, our account manager is fantastic",great_csm
+R0569,Mid-Market,78700.0,4,We'd love a working HubSpot sync to avoid double entry.,integrations
+R0570,Enterprise,355300.0,3,Th renewal increase is expensive or a team or size for what we actually use.,pricing
+R0571,Enterprise,373500.0,6,Reports can't be customised enough compared to what we had before,reporting_limits
+R0572,Mid-Market,67600.0,4,"In general, reports can't be custommised enough so we export everything o Excel!",reporting_limits
+R0573,Mid-Market,43000.0,5,"Overall, ticket respponses is slow to respond when something is urgent.",support_speed
+R0574,SMB,14400.0,5,decent overall,noise
+R0575,SMB,6900.0,2,The price is hard too justify coompared to alternatives!,pricing
+R0576,Mid-Market,68100.0,5,We'd love more integrations ith our tools so data stays in sync.,integrations
+R0577,Mid-Market,53700.0,7,Training new users took much longer tha promised for our tam nd really easy to use wih almost no training,onboarding
+R0578,Mid-Market,59600.0,4,"Generally, the iOS app crashes often for our field staff.",mobile_bugs
+R0579,SMB,7100.0,2,The iOS app crashes often for our field staff but very intuitive with almot no trraining.,mobile_bugs
+R0580,Enterprise,361000.0,6,The mobile app crashes often on older phones!,mobile_bugs
+R0581,SMB,15700.0,6,"Geerally, getting set up was confusing for our team nd the price is hard to justify given our budget!",onboarding
+R0582,SMB,13900.0,3,The cost per seat is too high this year.,pricing
+R0583,Enterprise,128300.0,5,-,noise
+R0584,Enterprise,187500.0,3,Reports don't let us slice by region and leadership wants more detail!,reporting_limits
+R0585,Mid-Market,53700.0,7,-,noise
+R0586,Mid-Market,33900.0,9,"Generlly, very intuitive love it.",ease_of_use
+R0587,Enterprise,290200.0,5,"To be fair, custom eportts are very limite and leadership wants more detail",reporting_limits
+R0588,Enterprise,163100.0,10,Very intuitive with almost no training great product.,ease_of_use
+R0589,SMB,9600.0,6,n/a,noise
+R0590,SMB,10500.0,7,"Geneerally, implementation needed more hand-holding andd we nearly gave up!",onboarding
+R0591,Enterprise,352300.0,2,"Suppport escalations take forever, however the analytics section lack flexibility wwe still build decks by hand.",support_speed
+R0592,Enterprise,238900.0,9,Really easy to use keep it up,ease_of_use
+R0593,SMB,17800.0,7,good,noise
+R0594,SMB,6200.0,1,"Hnestly, ticket responses is slow to respond when something is urgent!",support_speed
+R0595,SMB,9300.0,9,"To be fair, our rep goes above and beyond and drives real value!",great_csm
+R0596,Enterprise,160000.0,5,"GGenerally, please add native SAP connectivity so data stays in sync.",integrations
+R0597,SMB,10300.0,9,Super user friendly.,ease_of_use
+R0598,Mid-Market,51900.0,4,Training ew users was painful wth too few training materials!,onboarding
+R0599,SMB,8600.0,3,"Generally, traning new users needed more hand-holding for ou team.",onboarding
